@@ -30,7 +30,7 @@ To run this project locally on your machine:
 3. **Run the application:**
    *(Note: Tkinter is included in the standard Python utility library, so no external `pip install` is required).*
    ```bash
-   python3 guessing_game.py
+   python3 GuessingGame.py
    ```
 
 ## Future Roadmap
