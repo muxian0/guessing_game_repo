@@ -1,0 +1,9 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments (just in case you used one)
+venv/
+.venv/
+env/
